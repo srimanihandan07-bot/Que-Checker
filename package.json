@@ -1,0 +1,8 @@
+{
+  "name": "smart-queue",
+  "version": "1.0.0",
+  "description": "Smart Queue Management System",
+  "dependencies": {
+    "mongoose": "^8.0.0"
+  }
+}
